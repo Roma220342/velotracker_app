@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "VeloTracker",
+    "slug": "velotracker",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "velotracker",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "app.velotracker.app",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "location"
+        ],
+        "CFBundleDevelopmentRegion": "uk"
+      }
+    },
+    "plugins": [
+      "expo-dev-client",
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F6F1E7"
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "VeloTracker записує маршрут, дистанцію та швидкість поїздки, зокрема коли екран вимкнено.",
+          "locationAlwaysAndWhenInUsePermission": false,
+          "locationAlwaysPermission": false,
+          "motionUsagePermission": false
+        }
+      ],
+      "expo-image",
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
